@@ -1,0 +1,5 @@
+{
+  "name": "AI Video Idea Generator for Veo",
+  "description": "Generate creative video ideas and prompts for Google's Veo text-to-video model. Simply enter a topic and a visual style, and let the AI brainstorm a compelling concept for you.",
+  "requestFramePermissions": []
+}
